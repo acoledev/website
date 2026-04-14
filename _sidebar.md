@@ -1,0 +1,6 @@
+- 🏠 Home
+  - [Welcome](/)
+- 📄 Pages
+  - [About](/about)
+  - [Projects](/projects)
+  - [Contact](/contact)
